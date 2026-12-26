@@ -1,5 +1,7 @@
 # job-search
 
+[![Tests](https://github.com/AllChe10/job-search/actions/workflows/tests.yml/badge.svg)](https://github.com/AllChe10/job-search/actions/workflows/tests.yml)
+
 Собирает вакансии и заказы из RSS-лент hh.ru, Хабр Карьеры и FL.ru, отбирает подходящие по словам и пишет дайджест в Markdown. Отдельно ведёт воронку откликов: что отправлено, что ответили и когда пора напомнить о себе.
 
 Работает на стандартной библиотеке Python. Внешние пакеты нужны только для тестов.
