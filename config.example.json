@@ -1,0 +1,268 @@
+{
+  "output": "digest.md",
+  "funnel_output": "funnel.md",
+  "seen": "seen.json",
+  "applications": "applications.json",
+  "items_cache": "items_cache.json",
+  "follow_up_days": 7,
+  "max_items_per_source": 10,
+  "include": {
+    "qa": [
+      "qa",
+      "тест",
+      "quality",
+      "testing"
+    ],
+    "dev": [
+      "python",
+      "fastapi",
+      "backend",
+      "sdet",
+      "vibe"
+    ],
+    "freelance": [
+      "парс",
+      "спарс",
+      "распарс",
+      "тест",
+      "протест",
+      "автотест",
+      "pytest",
+      "selenium",
+      "playwright",
+      "qa",
+      "баг"
+    ]
+  },
+  "services": [
+    {
+      "name": "Парсинг и сбор данных",
+      "keywords": [
+        "парс",
+        "спарс",
+        "распарс",
+        "скрап",
+        "выгруз",
+        "сбор данн",
+        "собрать данн",
+        "конкурент"
+      ]
+    },
+    {
+      "name": "Excel/CSV и таблицы",
+      "keywords": [
+        "excel",
+        "csv",
+        "xlsx",
+        "таблиц",
+        "гугл-таблиц",
+        "google sheet",
+        "отчет",
+        "отчёт"
+      ]
+    },
+    {
+      "name": "Проверка сайта, формы, API",
+      "keywords": [
+        "проверка сайта",
+        "проверить сайт",
+        "тестирование сайта",
+        "тест сайта",
+        "проверка формы",
+        "проверить форму",
+        "проверка api",
+        "проверить api",
+        "проверить вёрстку",
+        "проверить верстку",
+        "проверка вёрстки",
+        "аудит сайта",
+        "аудит кода",
+        "технический аудит",
+        "тестировщик",
+        "тестирование",
+        "тест",
+        "протест",
+        "баг",
+        "qa",
+        "ошибк"
+      ]
+    },
+    {
+      "name": "Автотесты и CI",
+      "keywords": [
+        "автотест",
+        "pytest",
+        "playwright",
+        "selenium",
+        "тесты",
+        "ci",
+        "github actions"
+      ]
+    },
+    {
+      "name": "Скрипты и боты",
+      "keywords": [
+        "скрипт",
+        "бот",
+        "telegram",
+        "телеграм",
+        "автоматиз",
+        "макрос"
+      ]
+    },
+    {
+      "name": "Доработка после ИИ (вайб-код)",
+      "keywords": [
+        "вайб",
+        "vibe",
+        "нейросет",
+        "chatgpt",
+        "gpt",
+        "cursor",
+        "llm",
+        "ии-агент",
+        "ии агент",
+        "ии-бот",
+        "ии бот",
+        "ии-сайт",
+        "ии сайт"
+      ]
+    }
+  ],
+  "exclude": [
+    "senior",
+    "lead",
+    "руководитель",
+    "1с",
+    "java",
+    "продаж",
+    "директор",
+    "водитель",
+    "чертеж",
+    "чертёж",
+    "лаборат",
+    "курсов",
+    "диплом",
+    "реферат",
+    "контрольн",
+    "эссе",
+    "практических работ",
+    "маркетинг",
+    "лендинг",
+    "рассылк",
+    "seo",
+    "smm",
+    "реклам",
+    "установщик",
+    "монтаж",
+    "нагрузочн",
+    "jmeter",
+    "автоматизация игры",
+    "ведущий",
+    "middle",
+    "старший",
+    "оборудован",
+    "ремонт",
+    "инженер по качеству",
+    "инженер качества",
+    "помощник тестировщика техники",
+    "ассистент инженера-тестировщика",
+    "помощник инженера-тестировщика"
+  ],
+  "exclude_by_kind": {
+    "freelance": [
+      "php",
+      "wordpress",
+      "django",
+      "битрикс",
+      "bitrix",
+      "tilda",
+      "n8n",
+      "б24",
+      "бета-тест",
+      "бета тест",
+      "бета-тестирован",
+      "gta",
+      "гта",
+      "rp-сервер",
+      "rp сервер",
+      "личный кабинет"
+    ],
+    "dev": [
+      "преподавател",
+      "учител",
+      "репетитор",
+      "юрист",
+      "егэ",
+      "django",
+      "php",
+      "c++",
+      "аналитик"
+    ]
+  },
+  "sources": [
+    {
+      "name": "hh: QA, удалённо",
+      "parser": "hh",
+      "url": "https://hh.ru/search/vacancy/rss?text=QA&area=113&schedule=remote&experience=noExperience&order_by=publication_time"
+    },
+    {
+      "name": "hh: тестировщик, удалённо",
+      "parser": "hh",
+      "url": "https://hh.ru/search/vacancy/rss?text=%D1%82%D0%B5%D1%81%D1%82%D0%B8%D1%80%D0%BE%D0%B2%D1%89%D0%B8%D0%BA&area=113&schedule=remote&experience=noExperience&order_by=publication_time"
+    },
+    {
+      "name": "hh: стажировка, удалённо",
+      "parser": "hh",
+      "url": "https://hh.ru/search/vacancy/rss?text=%D1%81%D1%82%D0%B0%D0%B6%D0%B5%D1%80+%D1%82%D0%B5%D1%81%D1%82%D0%B8%D1%80%D0%BE%D0%B2%D1%89%D0%B8%D0%BA&area=113&schedule=remote&experience=noExperience&order_by=publication_time"
+    },
+    {
+      "name": "hh: QA, релокация",
+      "parser": "hh",
+      "url": "https://hh.ru/search/vacancy/rss?text=QA&area=1&area=2&area=66&experience=noExperience&order_by=publication_time"
+    },
+    {
+      "name": "hh: тестировщик, релокация",
+      "parser": "hh",
+      "url": "https://hh.ru/search/vacancy/rss?text=%D1%82%D0%B5%D1%81%D1%82%D0%B8%D1%80%D0%BE%D0%B2%D1%89%D0%B8%D0%BA&area=1&area=2&area=66&experience=noExperience&order_by=publication_time"
+    },
+    {
+      "name": "hh: python, удалённо",
+      "parser": "hh",
+      "kind": "dev",
+      "url": "https://hh.ru/search/vacancy/rss?text=python&area=113&schedule=remote&experience=noExperience&order_by=publication_time"
+    },
+    {
+      "name": "hh: python, релокация",
+      "parser": "hh",
+      "kind": "dev",
+      "url": "https://hh.ru/search/vacancy/rss?text=python&area=1&area=2&area=66&experience=noExperience&order_by=publication_time"
+    },
+    {
+      "name": "Хабр Карьера: QA, удалённо",
+      "parser": "habr",
+      "url": "https://career.habr.com/vacancies/rss?q=qa&remote=true&type=all"
+    },
+    {
+      "name": "Хабр Карьера: тестировщик, удалённо",
+      "parser": "habr",
+      "url": "https://career.habr.com/vacancies/rss?q=%D1%82%D0%B5%D1%81%D1%82%D0%B8%D1%80%D0%BE%D0%B2%D1%89%D0%B8%D0%BA&remote=true&type=all"
+    },
+    {
+      "name": "Хабр Карьера: стажер, удалённо",
+      "parser": "habr",
+      "url": "https://career.habr.com/vacancies/rss?q=%D1%81%D1%82%D0%B0%D0%B6%D0%B5%D1%80&remote=true&type=all"
+    },
+    {
+      "name": "Хабр Карьера: python, удалённо",
+      "parser": "habr",
+      "kind": "dev",
+      "url": "https://career.habr.com/vacancies/rss?q=python&remote=true&type=all"
+    },
+    {
+      "name": "FL.ru: задачи",
+      "parser": "fl",
+      "url": "https://www.fl.ru/rss/all.xml"
+    }
+  ]
+}

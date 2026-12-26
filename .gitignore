@@ -1,0 +1,18 @@
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+venv/
+.coverage
+htmlcov/
+.vscode/
+
+# Local configuration and run data
+config.json
+seen.json
+applications.json
+items_cache.json
+digest.log
+digest.md
+funnel.md
